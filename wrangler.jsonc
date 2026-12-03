@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "seamsemiconductors",
+  "compatibility_date": "2025-09-27",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+  // Static site only. To add a contact form later, add "main": "src/index.js"
+  // and an "ASSETS" binding, as in the Plus Opto site.
+}
